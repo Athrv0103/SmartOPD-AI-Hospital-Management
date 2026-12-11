@@ -1,4 +1,4 @@
-# SmartOPD AI — [INSERT PROJECT SUBTITLE / TAGLINE, e.g., Intelligent Outpatient Department Analytics & Triage Prototype]
+# SmartOPD AI
 
 > **Academic & Non-Clinical Disclaimer:** This application is an **academic prototype** developed strictly using **synthetic data** for educational and research purposes. It is **not** a validated medical device and is **not** intended for clinical diagnosis, medical triage, patient care decisions, or real-world hospital deployment.
 
