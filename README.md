@@ -75,4 +75,147 @@ A site-wide AI assistant available across the application's major sections.
 - Quick prompts for checking token waiting time, OPD timings and Hindi assistance.
 
 **Example queries:**
-- "Check
+- "Check MED-104 wait time."
+- "What are the OPD timings?"
+- "Hindi mein help karo."
+- "Which department has a longer queue?"
+
+### 6. ⏱️ Live Token & Queue Monitoring
+
+The application demonstrates token-based OPD queue tracking.
+
+Example token records displayed in the demo:
+
+| Token ID | Department |
+|---|---|
+| MED-102 | General Medicine |
+| MED-103 | General Medicine |
+| MED-104 | General Medicine |
+| MED-105 | General Medicine |
+| ORT-102 | Orthopaedics |
+
+The interface displays token status, patients ahead, current serving token and department information.
+
+---
+
+## 🛡️ AI Safety, Privacy & Guardrails
+
+SmartOPD AI follows a non-clinical, safety-focused approach.
+
+- **No medical advice:** The chatbot does not provide diagnosis, prescriptions or treatment recommendations.
+- **Personal data protection:** Phone-number and Aadhaar-like personal identifier patterns are blocked before reaching the AI.
+- **Clinical query restrictions:** Symptom and medicine-related queries are restricted.
+- **Server-side API handling:** Gemini API requests are routed through a backend Express endpoint, keeping API credentials on the server rather than exposing them in the frontend.
+- **Verified information:** Responses are grounded in available hospital SOPs, live queue information and computed KPI figures.
+- **Human oversight:** The prototype is intended to support hospital operations, not replace healthcare professionals.
+
+> ⚠️ **Important Disclaimer:** SmartOPD AI is an academic prototype developed using synthetic data for educational and demonstration purposes. It is not a validated medical device and must not be used for clinical diagnosis, medical triage, patient-care decisions or real-world hospital deployment.
+
+---
+
+## ⚙️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Google Gemini API | AI-powered chatbot responses |
+| Express.js | Backend API routing |
+| JavaScript | Application and chatbot functionality |
+| Synthetic Hospital Dataset | Simulated OPD and token information |
+| Google AI Studio | AI application development and prototyping |
+
+---
+
+## 🏗️ Application Architecture
+
+```text
+             SMARTOPD AI APPLICATION
+                       |
+        +--------------+--------------+
+        |              |              |
+   Patient         Receptionist    Admin
+  Assistant          Desk         Analytics
+        |              |              |
+        +--------------+--------------+
+                       |
+              Integrated AI Chatbot
+                       |
+              Backend Express Route
+                       |
+                Gemini API
+                       |
+          Context-Aware AI Responses
+                       |
+          Safety & Privacy Guardrails
+```
+
+The chatbot uses a server-side backend route for Gemini API communication. It receives the relevant application context and uses available operational information to generate non-clinical responses.
+
+---
+
+## 🖥️ Application Modules
+
+| Module | Main Purpose |
+|---|---|
+| Patient Assistant | Patient-facing token and OPD assistance |
+| Receptionist Desk | Front-desk operational support |
+| Admin Analytics | Hospital operational monitoring |
+| Dataset & Guardrails | Synthetic data and AI safety controls |
+| SmartOPD AI Chatbot | Multilingual, multi-turn non-clinical assistance |
+
+---
+
+## 🚀 How to Explore the Demo
+
+1. Open the SmartOPD AI application.
+2. Navigate through Patient Assistant, Receptionist Desk and Admin Analytics.
+3. Explore the live token status and queue information.
+4. Open the integrated chatbot.
+5. Try the suggested questions or enter a token ID such as `MED-104`.
+6. Switch between English, Hindi and Hinglish.
+7. Explore the Dataset & Guardrails section to understand the safety approach.
+
+🔗 **Live Demo:** [Open SmartOPD AI on Google AI Studio](https://ai.studio/apps/92db7272-ab04-4642-98f8-863fed3db40c)
+
+---
+
+## 📈 Expected Impact
+
+SmartOPD AI demonstrates the potential of AI-assisted digital tools to:
+
+- Improve access to routine OPD information.
+- Make token and queue information easier to understand.
+- Reduce repetitive non-clinical front-desk queries.
+- Improve operational visibility for hospital administrators.
+- Encourage responsible adoption of AI in healthcare management.
+
+These are intended benefits of the prototype and have not been established through a real-world hospital deployment study.
+
+---
+
+## ⚠️ Limitations
+
+- The application uses synthetic demonstration data.
+- Token status and queue information represent a simulated environment.
+- AI responses depend on the available context and configured hospital information.
+- The prototype has not been validated for real hospital operations.
+- It does not replace hospital information systems or professional clinical judgement.
+
+---
+
+## 🎓 Academic Project
+
+**Project Name:** SmartOPD AI  
+**Programme:** MBA – Healthcare Management  
+**Institution:** Chitkara Business School, Chitkara University  
+**Domain:** Healthcare Management | Artificial Intelligence | OPD Operations  
+**Development Platform:** Google AI Studio  
+
+---
+
+## 💡 Conclusion
+
+SmartOPD AI demonstrates how Artificial Intelligence can be integrated into outpatient department workflows through patient assistance, token tracking, receptionist support and administrative analytics.
+
+The project highlights the role of AI in improving access to operational information while maintaining privacy, safety and human oversight.
+
+**Building smarter OPD workflows through responsible AI.** 🚀
