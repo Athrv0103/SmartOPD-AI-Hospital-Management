@@ -1,105 +1,78 @@
-# SmartOPD AI
+# 🏥 SmartOPD AI
+### AI-Powered OPD Management & Patient Assistance Prototype
 
-> **Academic & Non-Clinical Disclaimer:** This application is an **academic prototype** developed strictly using **synthetic data** for educational and research purposes. It is **not** a validated medical device and is **not** intended for clinical diagnosis, medical triage, patient care decisions, or real-world hospital deployment.
-
----
-
-## 1. Project Title
-**SmartOPD AI:** [Insert Full Official Project Title as per University/Institution Submission]
+<p align="center">
+  <b>Smarter OPD Operations • Live Queue Monitoring • AI-Powered Assistance</b>
+</p>
 
 ---
 
-## 2. Student & Academic Details
+## 📌 Project Overview
 
-| Attribute | Details |
-| :--- | :--- |
-| **Student Name** | `[INSERT STUDENT FULL NAME]` |
-| **Programme** | `[INSERT DEGREE / PROGRAMME, e.g., B.Tech / M.Sc. / MBA in Healthcare Analytics]` |
-| **Roll Number** | `[INSERT UNIVERSITY ROLL NUMBER]` |
-| **Institution** | `[INSERT DEPARTMENT & INSTITUTION / UNIVERSITY NAME]` |
-| **Academic Year / Semester** | `[INSERT YEAR / SEMESTER, e.g., 2025–2026 / Semester VIII]` |
-| **Project Guide / Supervisor** | `[INSERT FACULTY SUPERVISOR NAME & DESIGNATION]` |
+**SmartOPD AI** is an AI-assisted Outpatient Department (OPD) management prototype designed to demonstrate how Artificial Intelligence can support hospital front-desk operations, patient assistance and operational decision-making.
 
----
+The application combines a live OPD token-tracking interface, department queue monitoring, administrative analytics and an integrated multilingual AI chatbot.
 
-## 3. Project Overview
-SmartOPD AI is an academic software prototype designed to model, analyse, and optimise Outpatient Department (OPD) workflows in hospitals. By combining synthetic hospital operational data with AI-assisted analytics, the application demonstrates how outpatient clinics can monitor patient flow, track key hospital performance indicators (KPIs), and identify operational bottlenecks in a simulated environment.
+Built as an academic prototype using synthetic hospital data, SmartOPD AI demonstrates how hospital staff and patients can access operational information through a unified digital interface.
 
----
+## 🎯 Project Objectives
 
-## 4. Healthcare Industry Problem Statement
-Outpatient Departments (OPDs) serve as the primary high-volume entry point for hospital care, yet they frequently suffer from operational inefficiencies, including:
-* **Unpredictable Patient Queues & Long Wait Times:** Manual token allocation and static scheduling lead to congestion during peak hours and prolonged patient waiting times.
-* **Suboptimal Specialist & Resource Utilisation:** Mismatches between patient symptom complexity, department allocation, and physician availability create uneven doctor workloads.
-* **Fragmented Operational Visibility:** Hospital administrators often rely on delayed, siloed reports rather than consolidated real-time KPIs to manage OPD throughput, no-shows, and follow-up adherence.
-* **Manual Administrative Overhead:** Paper-heavy registration and repetitive front-desk queries increase staff burden and scheduling errors.
+- Improve visibility of OPD token status and estimated waiting times.
+- Demonstrate AI-powered assistance for common non-clinical patient queries.
+- Support receptionists with access to token and department queue information.
+- Provide administrators with an operational analytics interface.
+- Demonstrate multilingual interaction in English, Hindi and Hinglish.
+- Apply privacy and safety guardrails to AI-generated responses.
 
 ---
 
-## 5. Research Aim and Objectives
+## ✨ Key Features
 
-### Aim
-To design and evaluate an AI-assisted Outpatient Department management and analytics prototype using synthetic hospital data to demonstrate data-driven OPD decision support.
+### 1. 👨‍⚕️ Patient Assistant
 
-### Objectives
-1. **Synthetic Data Modelling:** Construct a realistic, privacy-safe synthetic OPD dataset representing patient visits, appointment schedules, wait times, and departmental workloads.
-2. **KPI Monitoring Framework:** Implement automated calculation and visualisation of seven core hospital management KPIs across OPD operations.
-3. **AI-Assisted Decision Support:** Integrate `[INSERT ACTUAL AI/ML TECHNIQUE FROM CODE, e.g., predictive wait-time regression / LLM-based query assistant / symptom-to-department routing]` to support operational workflow analysis.
-4. **Usability & Functional Validation:** Evaluate system reliability, query accuracy, and response consistency using structured functional test cases.
-5. **Responsible AI Governance:** Enforce strict boundaries separating academic simulation from clinical decision-making while securing credentials and synthetic records.
+A patient-facing interface designed to provide access to basic OPD information.
 
----
+**Features include:**
+- Live token status and waiting-time display.
+- Active token identification.
+- Patients-ahead information.
+- Department and room details.
+- Quick-access options for OPD timings and assistance.
+- Integrated SmartOPD AI chatbot.
 
-## 6. Proposed AI Solution
-SmartOPD AI addresses outpatient workflow bottlenecks through a modular architecture:
-* **Core AI Mechanism:** `[INSERT ACTUAL MODEL/API USED IN YOUR CODE, e.g., Scikit-learn Random Forest / OpenAI API / Google Gemini API / Rule-based NLP]`
-* **Workflow Integration:** `[DESCRIBE HOW YOUR CODE PROCESSES INPUTS — e.g., Ingests synthetic OPD visit logs, computes operational KPIs, and runs AI inference to forecast wait times / answer administrative queries / recommend department routing]`
-* **Human-in-the-Loop Design:** All AI outputs are framed strictly as operational decision-support insights for administrators and coordinators rather than autonomous clinical directives.
+### 2. 🏥 Receptionist Desk
 
----
+A dedicated interface for demonstrating OPD front-desk workflow support.
 
-## 7. Application Features
-> *Note: Update the checklist below to reflect only the modules implemented in your source code.*
+It is designed to help reception staff access token-related information and monitor patient queue activity.
 
-* `[ ]` **Interactive OPD KPI Dashboard:** Displays real-time summary cards and visual charts for the seven hospital management KPIs.
-* `[ ]` **AI Operational Assistant / Query Engine:** `[INSERT ACTUAL FEATURE DESCRIPTION FROM CODE, e.g., Natural language interface for querying OPD bottlenecks and patient flow metrics]`
-* `[ ]` **Patient Queue & Wait-Time Simulation / Estimation:** `[INSERT ACTUAL FEATURE DESCRIPTION FROM CODE]`
-* `[ ]` **Department & Doctor Workload Analytics:** `[INSERT ACTUAL FEATURE DESCRIPTION FROM CODE]`
-* `[ ]` **Synthetic Data Explorer & Filtering:** Filter OPD records by date range, department, physician, or visit status.
-* `[ ]` **Automated Reporting / Export:** `[INSERT ACTUAL EXPORT FEATURE IF PRESENT, e.g., CSV/PDF summary export]`
+### 3. 📊 Admin Analytics
 
----
+An administrative view for monitoring OPD operational information.
 
-## 8. Target Users
+The module demonstrates how hospital management can use consolidated operational data to understand department-level workload and patient-flow patterns.
 
-| User Persona | Role in OPD Ecosystem | Primary Use Case in SmartOPD AI |
-| :--- | :--- | :--- |
-| **Hospital Operations Managers** | Oversee daily OPD throughput and resource allocation | Monitor wait times, queue congestion, and peak-hour bottlenecks |
-| **Hospital Administrators / Leadership** | Track institutional efficiency and financial/operational health | Review aggregated KPIs, no-show trends, and department utilisation |
-| **OPD Front-Desk / Scheduling Coordinators** | Manage patient check-ins, appointments, and referrals | Optimise appointment slots and reduce registration bottlenecks |
-| **Healthcare Informatics Researchers & Students** | Evaluate AI workflows in healthcare management | Benchmark AI models and KPI dashboards safely on synthetic data |
+### 4. 🗂️ Dataset & Guardrails
 
----
+A dedicated section for the synthetic dataset and AI safety controls.
 
-## 9. Application Architecture
+It demonstrates the importance of:
+- Using synthetic data for academic testing.
+- Restricting access to sensitive personal identifiers.
+- Applying non-clinical response boundaries.
+- Using verified hospital information for operational answers.
 
-```text
-+-------------------------------------------------------------------+
-|                        Presentation Layer                         |
-|   [INSERT FRONTEND FRAMEWORK, e.g., Streamlit / React / HTML-CSS] |
-+---------------------------------+---------------------------------+
-                                  |
-                                  v
-+-------------------------------------------------------------------+
-|                    Application & Analytics Layer                  |
-|  - KPI Computation Engine (7 Hospital Management KPIs)            |
-|  - Data Preprocessing & Filtering ([e.g., Pandas / NumPy])        |
-|  - AI / ML Inference Module ([INSERT ACTUAL AI MODULE / API])     |
-+---------------------------------+---------------------------------+
-                                  |
-                                  v
-+-------------------------------------------------------------------+
-|                        Data & Storage Layer                       |
-|  - Synthetic OPD Dataset ([INSERT FILE FORMAT, e.g., CSV/SQLite]) |
-|  - Environment Configuration (.env - excluded from Git)             |
-+-------------------------------------------------------------------+
+### 5. 🤖 Integrated SmartOPD AI Chatbot
+
+A site-wide AI assistant available across the application's major sections.
+
+**Key capabilities:**
+- Multi-turn conversational interaction.
+- Context-aware responses based on the active application section.
+- Automatic token ID detection, such as `MED-104`.
+- Conversation memory during the interaction.
+- English, Hindi and Hinglish language options.
+- Quick prompts for checking token waiting time, OPD timings and Hindi assistance.
+
+**Example queries:**
+- "Check
